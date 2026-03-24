@@ -70,7 +70,7 @@ function getURLParam(name) {
 function showDedicationText() { //seguidores
   let text = getURLParam('text');
   if (!text) {
-    text = `Para mi niña: Te amo más de lo que mis palabras pueden expresar, eres el amor de mi vida y siempre será así. Jamás olvides que siempre pero siempre tendrás mi apoyo en cada una de tus metas o sueños, no te rinda y sigue adelante que yo quiero verte ser LA MEJOR VETERINARIA DEL MUNDO, se que lo lograrás.`;  } else {
+    text = `Para mi niña: Te amo más de lo que mis palabras pueden expresar, eres el amor de mi vida y siempre será así. Jamás olvides que siempre pero siempre tendrás mi apoyo en cada una de tus metas o sueños, no te rindas y sigue adelante que yo quiero verte ser LA MEJOR VETERINARIA DEL MUNDO, se que lo lograrás.`;  } else {
     text = decodeURIComponent(text).replace(/\\n/g, '\n');
   }
   const container = document.getElementById('dedication-text');
